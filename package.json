@@ -3,8 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "eslint.config.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest",
+    "dev": "node --expose-gc src/index.js",
+    "measure": "nodemon src/measureArrayPerformance.js",
+    "substraction": "node src/utils/objSubstraction.js"
   },
   "keywords": [],
   "author": "Natalia Novikova <novikovanatalie@protonmail.com>",
@@ -12,6 +16,8 @@
   "devDependencies": {
     "@eslint/js": "^9.31.0",
     "eslint": "^9.31.0",
-    "globals": "^16.3.0"
+    "globals": "^16.3.0",
+    "nodemon": "^3.1.10",
+    "vitest": "^3.2.4"
   }
 }
